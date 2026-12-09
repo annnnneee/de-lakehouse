@@ -1,0 +1,26 @@
+[
+  {
+    "currency": "USD",
+    "url": "https://www.cbr.ru/scripts/XML_dynamic.asp?date_req1=01/12/2023&date_req2=15/09/2024&VAL_NM_RQ=R01235",
+    "sha256": "1a4f6e8ea942cf74cdee8a6a4b363c2c65713f191a5264fe5a7b06b74fd3a676",
+    "records": 194,
+    "min_date": "2023-12-01",
+    "max_date": "2024-09-14"
+  },
+  {
+    "currency": "EUR",
+    "url": "https://www.cbr.ru/scripts/XML_dynamic.asp?date_req1=01/12/2023&date_req2=15/09/2024&VAL_NM_RQ=R01239",
+    "sha256": "45708da2d2db514e7755a236d1ac8b5a5227e9674f385f562323d35faa5dffbc",
+    "records": 194,
+    "min_date": "2023-12-01",
+    "max_date": "2024-09-14"
+  },
+  {
+    "currency": "KZT",
+    "url": "https://www.cbr.ru/scripts/XML_dynamic.asp?date_req1=01/12/2023&date_req2=15/09/2024&VAL_NM_RQ=R01335",
+    "sha256": "68fc24295073b499791c1f6d30ace9ff4960dfb0c41bad181142821061edd7f0",
+    "records": 194,
+    "min_date": "2023-12-01",
+    "max_date": "2024-09-14"
+  }
+]

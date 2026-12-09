@@ -1,0 +1,32 @@
+{
+  "rows": 229388,
+  "columns": [
+    "source",
+    "vacancy_id",
+    "status",
+    "snapshot_date",
+    "published_at",
+    "area",
+    "employer_id",
+    "employer_inn",
+    "employer_ogrn",
+    "employer_name",
+    "name",
+    "role",
+    "sphere",
+    "salary_from",
+    "salary_to",
+    "currency",
+    "gross",
+    "experience",
+    "schedule",
+    "employment",
+    "key_skills",
+    "description",
+    "url"
+  ],
+  "all_strings": true,
+  "format": "PARQUET",
+  "iceberg_metadata": "s3://de-lakehouse/20261209-200756-e32652/bronze/vacancies/metadata/00034-fc2e9f85-3157-4412-ad24-fb69ceadbfe9.metadata.json",
+  "files": 34
+}

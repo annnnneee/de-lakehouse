@@ -1,0 +1,20 @@
+Время: 2026-12-09T20:18:03.274528+03:00
+Команда: python scripts/lab.py inventory
+S3 bucket: de-lakehouse объектов: 164 байт: 201185723
+bronze объектов: 137
+  20261209-200756-e32652/bronze/vacancies/data/00000-0-109f2ffa-72f9-4e1a-b80e-1c402201f462.parquet 5927938
+  20261209-200756-e32652/bronze/vacancies/data/00000-0-192d3ff2-2bc5-4cb0-a28a-37b152763835.parquet 5734187
+  20261209-200756-e32652/bronze/vacancies/data/00000-0-195397f3-1674-4c7c-b5ba-ce208d6130bc.parquet 6158421
+silver объектов: 15
+  20261209-200756-e32652/silver/vacancies/data/published_month=2023-12/00000-9-08bdf456-b84d-4d47-97d1-16fd3aa68c80.parquet 34332
+  20261209-200756-e32652/silver/vacancies/data/published_month=2024-01/00000-8-08bdf456-b84d-4d47-97d1-16fd3aa68c80.parquet 30622
+  20261209-200756-e32652/silver/vacancies/data/published_month=2024-02/00000-7-08bdf456-b84d-4d47-97d1-16fd3aa68c80.parquet 47854
+gold объектов: 12
+  20261209-200756-e32652/gold/skills/data/00000-0-36648267-e1f1-4731-aa74-12c244ef5067.parquet 622539
+  20261209-200756-e32652/gold/skills/data/00000-0-c19697e4-3d1a-4ef3-86df-363144107b48.parquet 621207
+  20261209-200756-e32652/gold/skills/metadata/00000-e85888e0-484d-4c0f-85c2-bbfd21cd9e7a.metadata.json 1071
+Полный список: s3_objects.json
+hw3 {'rows': 134173, 'non_null_medians': 412, 'thresholds': [30]}
+current {'rows': 134173, 'non_null_medians': 1714, 'thresholds': [10]}
+Код завершения: 0
+Журнал: logs/20261209-201803-273883-inventory.txt

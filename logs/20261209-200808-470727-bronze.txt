@@ -1,0 +1,8 @@
+Время: 2026-12-09T20:08:08.470968+03:00
+Команда: python scripts/lab.py bronze
+Bronze: все IT-вакансии, строк: 229388 колонок: 23
+Все колонки string, файлы PARQUET, таблица Iceberg v2
+Файлов данных: 34
+Метаданные: s3://de-lakehouse/20261209-200756-e32652/bronze/vacancies/metadata/00034-fc2e9f85-3157-4412-ad24-fb69ceadbfe9.metadata.json
+Код завершения: 0
+Журнал: logs/20261209-200808-470727-bronze.txt

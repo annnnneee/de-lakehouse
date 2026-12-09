@@ -1,0 +1,16 @@
+{
+  "hw3": {
+    "rows": 134173,
+    "non_null_medians": 412,
+    "thresholds": [
+      30
+    ]
+  },
+  "current": {
+    "rows": 134173,
+    "non_null_medians": 1714,
+    "thresholds": [
+      10
+    ]
+  }
+}

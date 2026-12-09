@@ -1,0 +1,102 @@
+{
+  "tag": "hw3",
+  "old_snapshot": 7225371449087951713,
+  "new_snapshot": 6105347348228874196,
+  "old_tag_unchanged": true,
+  "counts_unchanged": true,
+  "rows": 134173,
+  "newly_visible_medians": 1302,
+  "expected_10_to_29": 1302,
+  "examples": [
+    {
+      "stack_size": 1,
+      "stack": [
+        "ai"
+      ],
+      "salary_count": 11,
+      "old_median": null,
+      "new_median": "152250.00"
+    },
+    {
+      "stack_size": 1,
+      "stack": [
+        "aiogram"
+      ],
+      "salary_count": 16,
+      "old_median": null,
+      "new_median": "212555.65"
+    },
+    {
+      "stack_size": 1,
+      "stack": [
+        "alembic"
+      ],
+      "salary_count": 10,
+      "old_median": null,
+      "new_median": "174000.00"
+    },
+    {
+      "stack_size": 1,
+      "stack": [
+        "atlassian jira"
+      ],
+      "salary_count": 10,
+      "old_median": null,
+      "new_median": "177500.00"
+    },
+    {
+      "stack_size": 1,
+      "stack": [
+        "aws"
+      ],
+      "salary_count": 11,
+      "old_median": null,
+      "new_median": "239250.00"
+    },
+    {
+      "stack_size": 1,
+      "stack": [
+        "big data"
+      ],
+      "salary_count": 11,
+      "old_median": null,
+      "new_median": "174000.00"
+    },
+    {
+      "stack_size": 1,
+      "stack": [
+        "bootstrap"
+      ],
+      "salary_count": 12,
+      "old_median": null,
+      "new_median": "107500.00"
+    },
+    {
+      "stack_size": 1,
+      "stack": [
+        "bottle"
+      ],
+      "salary_count": 11,
+      "old_median": null,
+      "new_median": "375000.00"
+    },
+    {
+      "stack_size": 1,
+      "stack": [
+        "c#"
+      ],
+      "salary_count": 19,
+      "old_median": null,
+      "new_median": "80000.00"
+    },
+    {
+      "stack_size": 1,
+      "stack": [
+        "c/c++"
+      ],
+      "salary_count": 22,
+      "old_median": null,
+      "new_median": "150000.00"
+    }
+  ]
+}

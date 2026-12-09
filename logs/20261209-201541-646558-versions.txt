@@ -1,0 +1,27 @@
+Время: 2026-12-09T20:15:41.646877+03:00
+Команда: python scripts/lab.py versions
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/09 20:15:45 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/09 20:15:45 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in mesos/standalone/kubernetes and LOCAL_DIRS in YARN).
+История снапшотов Gold:
+2026-12-09 17:12:32.125000 id: 7225371449087951713 parent: None operation: append
+2026-12-09 17:16:20.855000 id: 918876054284041988 parent: 7225371449087951713 operation: delete
+2026-12-09 17:16:21.229000 id: 6105347348228874196 parent: 918876054284041988 operation: append
+PyIceberg overwrite сохраняет delete и append в одной транзакции: поэтому в истории три снапшота.
+hw3: 7225371449087951713 текущий: 6105347348228874196
+Предыдущая версия прочитана по метке hw3, данные не изменились
+Количество стеков и частоты прежние: 134173
+Новых медиан для групп с 10–29 зарплатами: 1302
+ai | n = 11 | None → 152250.00
+aiogram | n = 16 | None → 212555.65
+alembic | n = 10 | None → 174000.00
+atlassian jira | n = 10 | None → 177500.00
+aws | n = 11 | None → 239250.00
+big data | n = 11 | None → 174000.00
+bootstrap | n = 12 | None → 107500.00
+bottle | n = 11 | None → 375000.00
+c# | n = 19 | None → 80000.00
+c/c++ | n = 22 | None → 150000.00
+Код завершения: 0
+Журнал: logs/20261209-201541-646558-versions.txt

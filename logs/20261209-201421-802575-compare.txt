@@ -1,0 +1,19 @@
+Время: 2026-12-09T20:14:21.802822+03:00
+Команда: python scripts/lab.py compare
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/09 20:14:29 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/09 20:14:29 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in mesos/standalone/kubernetes and LOCAL_DIRS in YARN).
+Топ-10 k=1: стеки и частоты совпали с ДЗ 3
+Топ-10 k=2: стеки и частоты совпали с ДЗ 3
+Топ-10 k=3: стеки и частоты совпали с ДЗ 3
+Проверено всех стеков: 134173 строк зарплатных CSV ДЗ 3: 1012
+Медианы при старой логике ДЗ 3 совпали во всех группах
+Изменилось медиан среди 30 топ-строк: 27
+Причина: добавлены gross-зарплаты и валютные суммы, применены проверки качества
+python | ДЗ 3: 150000.00 → новая: 155295.00 | зарплат: 709 → 1135
+postgresql | ДЗ 3: 170000.00 → новая: 175000.00 | зарплат: 341 → 544
+git | ДЗ 3: 140000.00 → новая: 150000.00 | зарплат: 275 → 470
+Первая версия Gold получила Iceberg-метку hw3: 7225371449087951713
+Код завершения: 0
+Журнал: logs/20261209-201421-802575-compare.txt

@@ -1,0 +1,137 @@
+[
+  {
+    "committed_at": "2026-12-09 17:12:32.125000",
+    "snapshot_id": 7225371449087951713,
+    "parent_id": null,
+    "operation": "append",
+    "manifest_list": "s3://de-lakehouse/20261209-200756-e32652/gold/skills/metadata/snap-7225371449087951713-0-36648267-e1f1-4731-aa74-12c244ef5067.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "622539"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "134173"
+      ],
+      [
+        "total-data-files",
+        "1"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "134173"
+      ],
+      [
+        "total-files-size",
+        "622539"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 17:16:20.855000",
+    "snapshot_id": 918876054284041988,
+    "parent_id": 7225371449087951713,
+    "operation": "delete",
+    "manifest_list": "s3://de-lakehouse/20261209-200756-e32652/gold/skills/metadata/snap-918876054284041988-0-a217d6f9-fdb3-4182-b0e0-7b4ddfab18b8.avro",
+    "summary": [
+      [
+        "removed-files-size",
+        "622539"
+      ],
+      [
+        "deleted-data-files",
+        "1"
+      ],
+      [
+        "deleted-records",
+        "134173"
+      ],
+      [
+        "total-data-files",
+        "0"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "0"
+      ],
+      [
+        "total-files-size",
+        "0"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 17:16:21.229000",
+    "snapshot_id": 6105347348228874196,
+    "parent_id": 918876054284041988,
+    "operation": "append",
+    "manifest_list": "s3://de-lakehouse/20261209-200756-e32652/gold/skills/metadata/snap-6105347348228874196-0-c19697e4-3d1a-4ef3-86df-363144107b48.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "621207"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "134173"
+      ],
+      [
+        "total-data-files",
+        "1"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "134173"
+      ],
+      [
+        "total-files-size",
+        "621207"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  }
+]

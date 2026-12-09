@@ -1,0 +1,257 @@
+{
+  "rows": 3892,
+  "same_ids_as_hw3": true,
+  "salary_status": {
+    "missing": 2446,
+    "invalid": 1,
+    "valid": 1445
+  },
+  "gross_converted": 461,
+  "fx_converted": 114,
+  "legacy_salary_count": 912,
+  "partitions": 10,
+  "partition_transform": "[\n  1000: published_month: month(1)\n]",
+  "schema": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "published_at",
+        "type": "date",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "currency",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "source",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "vacancy_id",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "status",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "snapshot_date",
+        "type": "date",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "area",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "employer_id",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "employer_inn",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "employer_ogrn",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "employer_name",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "role",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "sphere",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "salary_from",
+        "type": "decimal(18,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "salary_to",
+        "type": "decimal(18,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "gross",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "experience",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "schedule",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "employment",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "key_skills",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "url",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "salary_from_raw",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "salary_to_raw",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "vacancy_id_raw",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "gross_raw",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "skills",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": false
+        },
+        "nullable": false,
+        "metadata": {}
+      },
+      {
+        "name": "rate_rub",
+        "type": "decimal(20,10)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "rate_date",
+        "type": "date",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "dq_required",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "dq_date",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "dq_skills",
+        "type": "boolean",
+        "nullable": false,
+        "metadata": {}
+      },
+      {
+        "name": "dq_numeric",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "dq_salary_order",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "dq_conversion",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "dq_salary_range",
+        "type": "boolean",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "salary_net_rub",
+        "type": "decimal(18,2)",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "salary_status",
+        "type": "string",
+        "nullable": false,
+        "metadata": {}
+      },
+      {
+        "name": "legacy_salary_rub",
+        "type": "decimal(18,2)",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+Время: 2026-12-09T20:10:08.443708+03:00
+Команда: python scripts/lab.py silver
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/09 20:10:12 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/09 20:10:12 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in mesos/standalone/kubernetes and LOCAL_DIRS in YARN).
+dq_required: нарушений 0
+dq_date: нарушений 0
+dq_skills: нарушений 0
+dq_numeric: нарушений 0
+dq_salary_order: нарушений 0
+dq_conversion: нарушений 0
+dq_salary_range: нарушений 1
+dq_unique_id: нарушений 0
+Silver: 3892 вакансии, ID совпали с ДЗ 3
+Зарплаты: {'missing': 2446, 'invalid': 1, 'valid': 1445} gross пересчитано: 461 валютных: 114
+Рублёвых зарплат на руки по правилу ДЗ 3: 912
+Партиционирование Iceberg: [
+  1000: published_month: month(1)
+]
++-------+-----+
+|month  |count|
++-------+-----+
+|2023-12|257  |
+|2024-01|194  |
+|2024-02|462  |
+|2024-03|567  |
+|2024-04|182  |
+|2024-05|251  |
+|2024-06|169  |
+|2024-07|426  |
+|2024-08|800  |
+|2024-09|584  |
++-------+-----+
+
+Проверки качества сохранены в quality.json. Некорректные зарплаты исключены только из медиан.
+Код завершения: 0
+Журнал: logs/20261209-201008-441229-silver.txt

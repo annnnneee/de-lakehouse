@@ -1,0 +1,43 @@
+{
+  "dq_required": {
+    "failed": 0,
+    "examples": []
+  },
+  "dq_date": {
+    "failed": 0,
+    "examples": []
+  },
+  "dq_skills": {
+    "failed": 0,
+    "examples": []
+  },
+  "dq_numeric": {
+    "failed": 0,
+    "examples": []
+  },
+  "dq_salary_order": {
+    "failed": 0,
+    "examples": []
+  },
+  "dq_conversion": {
+    "failed": 0,
+    "examples": []
+  },
+  "dq_salary_range": {
+    "failed": 1,
+    "examples": [
+      {
+        "vacancy_id": 92362909,
+        "name": "Python разработчик (Middle)",
+        "salary_from_raw": "140",
+        "salary_to_raw": "",
+        "currency": "RUR",
+        "gross_raw": "false"
+      }
+    ]
+  },
+  "dq_unique_id": {
+    "failed": 0,
+    "examples": []
+  }
+}

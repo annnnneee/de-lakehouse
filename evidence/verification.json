@@ -1,0 +1,27 @@
+{
+  "run_id": "20261209-200756-e32652",
+  "checks": {
+    "baseline_unchanged": true,
+    "three_iceberg_tables": true,
+    "bronze_all_string": true,
+    "bronze_rows": true,
+    "silver_month_partition": true,
+    "silver_rows": true,
+    "quality_checks": true,
+    "hw3_all_frequencies_and_medians": true,
+    "named_snapshot": true,
+    "same_stacks_and_counts": true,
+    "threshold_30_then_10": true,
+    "only_10_to_29_changed": true,
+    "all_exact_medians_independent_check": true,
+    "snapshots_preserved": true,
+    "logs_present": true,
+    "s3_evidence": true,
+    "archive_sha256": true,
+    "archive_files": true,
+    "s3_files_exist": true
+  },
+  "all_passed": true,
+  "results": "results/20261209-200756-e32652",
+  "new_medians": 1302
+}

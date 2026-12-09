@@ -1,0 +1,362 @@
+[
+  {
+    "size": 1,
+    "stack": [
+      "python"
+    ],
+    "vacancies": 2855,
+    "hw3_salary_count": 709,
+    "new_salary_count": 1135,
+    "hw3_median_at_30": "150000.00",
+    "new_median_at_30": "155295.00"
+  },
+  {
+    "size": 1,
+    "stack": [
+      "postgresql"
+    ],
+    "vacancies": 1345,
+    "hw3_salary_count": 341,
+    "new_salary_count": 544,
+    "hw3_median_at_30": "170000.00",
+    "new_median_at_30": "175000.00"
+  },
+  {
+    "size": 1,
+    "stack": [
+      "git"
+    ],
+    "vacancies": 943,
+    "hw3_salary_count": 275,
+    "new_salary_count": 470,
+    "hw3_median_at_30": "140000.00",
+    "new_median_at_30": "150000.00"
+  },
+  {
+    "size": 1,
+    "stack": [
+      "docker"
+    ],
+    "vacancies": 834,
+    "hw3_salary_count": 204,
+    "new_salary_count": 330,
+    "hw3_median_at_30": "157500.00",
+    "new_median_at_30": "177704.13"
+  },
+  {
+    "size": 1,
+    "stack": [
+      "sql"
+    ],
+    "vacancies": 790,
+    "hw3_salary_count": 231,
+    "new_salary_count": 359,
+    "hw3_median_at_30": "150000.00",
+    "new_median_at_30": "152250.00"
+  },
+  {
+    "size": 1,
+    "stack": [
+      "django framework"
+    ],
+    "vacancies": 743,
+    "hw3_salary_count": 209,
+    "new_salary_count": 306,
+    "hw3_median_at_30": "145000.00",
+    "new_median_at_30": "150000.00"
+  },
+  {
+    "size": 1,
+    "stack": [
+      "linux"
+    ],
+    "vacancies": 687,
+    "hw3_salary_count": 195,
+    "new_salary_count": 270,
+    "hw3_median_at_30": "140000.00",
+    "new_median_at_30": "150000.00"
+  },
+  {
+    "size": 1,
+    "stack": [
+      "fastapi"
+    ],
+    "vacancies": 534,
+    "hw3_salary_count": 162,
+    "new_salary_count": 210,
+    "hw3_median_at_30": "175000.00",
+    "new_median_at_30": "179175.00"
+  },
+  {
+    "size": 1,
+    "stack": [
+      "redis"
+    ],
+    "vacancies": 485,
+    "hw3_salary_count": 149,
+    "new_salary_count": 261,
+    "hw3_median_at_30": "175000.00",
+    "new_median_at_30": "174000.00"
+  },
+  {
+    "size": 1,
+    "stack": [
+      "django"
+    ],
+    "vacancies": 369,
+    "hw3_salary_count": 112,
+    "new_salary_count": 163,
+    "hw3_median_at_30": "150000.00",
+    "new_median_at_30": "175000.00"
+  },
+  {
+    "size": 2,
+    "stack": [
+      "postgresql",
+      "python"
+    ],
+    "vacancies": 1304,
+    "hw3_salary_count": 321,
+    "new_salary_count": 522,
+    "hw3_median_at_30": "175000.00",
+    "new_median_at_30": "175000.00"
+  },
+  {
+    "size": 2,
+    "stack": [
+      "git",
+      "python"
+    ],
+    "vacancies": 905,
+    "hw3_salary_count": 260,
+    "new_salary_count": 453,
+    "hw3_median_at_30": "135000.00",
+    "new_median_at_30": "150000.00"
+  },
+  {
+    "size": 2,
+    "stack": [
+      "docker",
+      "python"
+    ],
+    "vacancies": 792,
+    "hw3_salary_count": 196,
+    "new_salary_count": 320,
+    "hw3_median_at_30": "160000.00",
+    "new_median_at_30": "180000.00"
+  },
+  {
+    "size": 2,
+    "stack": [
+      "python",
+      "sql"
+    ],
+    "vacancies": 773,
+    "hw3_salary_count": 222,
+    "new_salary_count": 350,
+    "hw3_median_at_30": "150000.00",
+    "new_median_at_30": "152250.00"
+  },
+  {
+    "size": 2,
+    "stack": [
+      "django framework",
+      "python"
+    ],
+    "vacancies": 722,
+    "hw3_salary_count": 203,
+    "new_salary_count": 298,
+    "hw3_median_at_30": "140000.00",
+    "new_median_at_30": "150000.00"
+  },
+  {
+    "size": 2,
+    "stack": [
+      "linux",
+      "python"
+    ],
+    "vacancies": 660,
+    "hw3_salary_count": 189,
+    "new_salary_count": 264,
+    "hw3_median_at_30": "140000.00",
+    "new_median_at_30": "149567.49"
+  },
+  {
+    "size": 2,
+    "stack": [
+      "fastapi",
+      "python"
+    ],
+    "vacancies": 508,
+    "hw3_salary_count": 149,
+    "new_salary_count": 197,
+    "hw3_median_at_30": "175000.00",
+    "new_median_at_30": "180000.00"
+  },
+  {
+    "size": 2,
+    "stack": [
+      "git",
+      "postgresql"
+    ],
+    "vacancies": 494,
+    "hw3_salary_count": 145,
+    "new_salary_count": 238,
+    "hw3_median_at_30": "140000.00",
+    "new_median_at_30": "152250.00"
+  },
+  {
+    "size": 2,
+    "stack": [
+      "docker",
+      "postgresql"
+    ],
+    "vacancies": 484,
+    "hw3_salary_count": 120,
+    "new_salary_count": 212,
+    "hw3_median_at_30": "152500.00",
+    "new_median_at_30": "190700.00"
+  },
+  {
+    "size": 2,
+    "stack": [
+      "python",
+      "redis"
+    ],
+    "vacancies": 457,
+    "hw3_salary_count": 138,
+    "new_salary_count": 242,
+    "hw3_median_at_30": "180000.00",
+    "new_median_at_30": "174000.00"
+  },
+  {
+    "size": 3,
+    "stack": [
+      "git",
+      "postgresql",
+      "python"
+    ],
+    "vacancies": 475,
+    "hw3_salary_count": 135,
+    "new_salary_count": 226,
+    "hw3_median_at_30": "140000.00",
+    "new_median_at_30": "152250.00"
+  },
+  {
+    "size": 3,
+    "stack": [
+      "docker",
+      "postgresql",
+      "python"
+    ],
+    "vacancies": 464,
+    "hw3_salary_count": 114,
+    "new_salary_count": 204,
+    "hw3_median_at_30": "157500.00",
+    "new_median_at_30": "195700.00"
+  },
+  {
+    "size": 3,
+    "stack": [
+      "django framework",
+      "postgresql",
+      "python"
+    ],
+    "vacancies": 429,
+    "hw3_salary_count": 106,
+    "new_salary_count": 165,
+    "hw3_median_at_30": "140000.00",
+    "new_median_at_30": "150000.00"
+  },
+  {
+    "size": 3,
+    "stack": [
+      "postgresql",
+      "python",
+      "sql"
+    ],
+    "vacancies": 362,
+    "hw3_salary_count": 94,
+    "new_salary_count": 183,
+    "hw3_median_at_30": "147500.00",
+    "new_median_at_30": "155295.00"
+  },
+  {
+    "size": 3,
+    "stack": [
+      "git",
+      "linux",
+      "python"
+    ],
+    "vacancies": 344,
+    "hw3_salary_count": 120,
+    "new_salary_count": 156,
+    "hw3_median_at_30": "140000.00",
+    "new_median_at_30": "135000.00"
+  },
+  {
+    "size": 3,
+    "stack": [
+      "docker",
+      "git",
+      "python"
+    ],
+    "vacancies": 336,
+    "hw3_salary_count": 92,
+    "new_salary_count": 167,
+    "hw3_median_at_30": "135000.00",
+    "new_median_at_30": "174000.00"
+  },
+  {
+    "size": 3,
+    "stack": [
+      "git",
+      "python",
+      "sql"
+    ],
+    "vacancies": 299,
+    "hw3_salary_count": 91,
+    "new_salary_count": 159,
+    "hw3_median_at_30": "140000.00",
+    "new_median_at_30": "152250.00"
+  },
+  {
+    "size": 3,
+    "stack": [
+      "fastapi",
+      "postgresql",
+      "python"
+    ],
+    "vacancies": 298,
+    "hw3_salary_count": 77,
+    "new_salary_count": 111,
+    "hw3_median_at_30": "180000.00",
+    "new_median_at_30": "200000.00"
+  },
+  {
+    "size": 3,
+    "stack": [
+      "postgresql",
+      "python",
+      "redis"
+    ],
+    "vacancies": 294,
+    "hw3_salary_count": 93,
+    "new_salary_count": 135,
+    "hw3_median_at_30": "200000.00",
+    "new_median_at_30": "200000.00"
+  },
+  {
+    "size": 3,
+    "stack": [
+      "django framework",
+      "git",
+      "python"
+    ],
+    "vacancies": 280,
+    "hw3_salary_count": 102,
+    "new_salary_count": 141,
+    "hw3_median_at_30": "125000.00",
+    "new_median_at_30": "125000.00"
+  }
+]

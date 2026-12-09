@@ -1,0 +1,385 @@
+{
+  "name": "gold.skills",
+  "location": "s3://de-lakehouse/20261209-200756-e32652/gold/skills",
+  "metadata_location": "s3://de-lakehouse/20261209-200756-e32652/gold/skills/metadata/00003-194388c2-ebca-46cc-ac40-7ab9bef393ae.metadata.json",
+  "schema": {
+    "type": "struct",
+    "fields": [
+      {
+        "id": 1,
+        "name": "stack_size",
+        "type": "int",
+        "required": true
+      },
+      {
+        "id": 2,
+        "name": "stack",
+        "type": {
+          "type": "list",
+          "element-id": 7,
+          "element": "string",
+          "element-required": false
+        },
+        "required": true
+      },
+      {
+        "id": 3,
+        "name": "vacancies",
+        "type": "long",
+        "required": true
+      },
+      {
+        "id": 4,
+        "name": "salary_count",
+        "type": "long",
+        "required": true
+      },
+      {
+        "id": 5,
+        "name": "median_salary_rub",
+        "type": "decimal(18, 2)",
+        "required": false
+      },
+      {
+        "id": 6,
+        "name": "minimum_salary_count",
+        "type": "int",
+        "required": true
+      }
+    ],
+    "schema-id": 0,
+    "identifier-field-ids": []
+  },
+  "partition_spec": {
+    "spec-id": 0,
+    "fields": []
+  },
+  "snapshot_id": 6105347348228874196,
+  "snapshots": [
+    {
+      "committed_at": "2026-12-09 17:12:32.125000",
+      "snapshot_id": 7225371449087951713,
+      "parent_id": null,
+      "operation": "append",
+      "manifest_list": "s3://de-lakehouse/20261209-200756-e32652/gold/skills/metadata/snap-7225371449087951713-0-36648267-e1f1-4731-aa74-12c244ef5067.avro",
+      "summary": [
+        [
+          "added-files-size",
+          "622539"
+        ],
+        [
+          "added-data-files",
+          "1"
+        ],
+        [
+          "added-records",
+          "134173"
+        ],
+        [
+          "total-data-files",
+          "1"
+        ],
+        [
+          "total-delete-files",
+          "0"
+        ],
+        [
+          "total-records",
+          "134173"
+        ],
+        [
+          "total-files-size",
+          "622539"
+        ],
+        [
+          "total-position-deletes",
+          "0"
+        ],
+        [
+          "total-equality-deletes",
+          "0"
+        ]
+      ]
+    },
+    {
+      "committed_at": "2026-12-09 17:16:20.855000",
+      "snapshot_id": 918876054284041988,
+      "parent_id": 7225371449087951713,
+      "operation": "delete",
+      "manifest_list": "s3://de-lakehouse/20261209-200756-e32652/gold/skills/metadata/snap-918876054284041988-0-a217d6f9-fdb3-4182-b0e0-7b4ddfab18b8.avro",
+      "summary": [
+        [
+          "removed-files-size",
+          "622539"
+        ],
+        [
+          "deleted-data-files",
+          "1"
+        ],
+        [
+          "deleted-records",
+          "134173"
+        ],
+        [
+          "total-data-files",
+          "0"
+        ],
+        [
+          "total-delete-files",
+          "0"
+        ],
+        [
+          "total-records",
+          "0"
+        ],
+        [
+          "total-files-size",
+          "0"
+        ],
+        [
+          "total-position-deletes",
+          "0"
+        ],
+        [
+          "total-equality-deletes",
+          "0"
+        ]
+      ]
+    },
+    {
+      "committed_at": "2026-12-09 17:16:21.229000",
+      "snapshot_id": 6105347348228874196,
+      "parent_id": 918876054284041988,
+      "operation": "append",
+      "manifest_list": "s3://de-lakehouse/20261209-200756-e32652/gold/skills/metadata/snap-6105347348228874196-0-c19697e4-3d1a-4ef3-86df-363144107b48.avro",
+      "summary": [
+        [
+          "added-files-size",
+          "621207"
+        ],
+        [
+          "added-data-files",
+          "1"
+        ],
+        [
+          "added-records",
+          "134173"
+        ],
+        [
+          "total-data-files",
+          "1"
+        ],
+        [
+          "total-delete-files",
+          "0"
+        ],
+        [
+          "total-records",
+          "134173"
+        ],
+        [
+          "total-files-size",
+          "621207"
+        ],
+        [
+          "total-position-deletes",
+          "0"
+        ],
+        [
+          "total-equality-deletes",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "files": [
+    {
+      "content": 0,
+      "file_path": "s3://de-lakehouse/20261209-200756-e32652/gold/skills/data/00000-0-c19697e4-3d1a-4ef3-86df-363144107b48.parquet",
+      "file_format": "PARQUET",
+      "spec_id": 0,
+      "partition": {},
+      "record_count": 134173,
+      "file_size_in_bytes": 621207,
+      "column_sizes": [
+        [
+          1,
+          123
+        ],
+        [
+          7,
+          534608
+        ],
+        [
+          3,
+          40847
+        ],
+        [
+          4,
+          38071
+        ],
+        [
+          5,
+          5157
+        ],
+        [
+          6,
+          88
+        ]
+      ],
+      "value_counts": [
+        [
+          1,
+          134173
+        ],
+        [
+          7,
+          382183
+        ],
+        [
+          3,
+          134173
+        ],
+        [
+          4,
+          134173
+        ],
+        [
+          5,
+          134173
+        ],
+        [
+          6,
+          134173
+        ]
+      ],
+      "null_value_counts": [
+        [
+          1,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          132459
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "nan_value_counts": [],
+      "lower_bounds": [
+        [
+          1,
+          "b'\\x01\\x00\\x00\\x00'"
+        ],
+        [
+          3,
+          "b'\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+        ],
+        [
+          4,
+          "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+        ],
+        [
+          5,
+          "b'O\\xa6\\xa0'"
+        ],
+        [
+          6,
+          "b'\\n\\x00\\x00\\x00'"
+        ]
+      ],
+      "upper_bounds": [
+        [
+          1,
+          "b'\\x03\\x00\\x00\\x00'"
+        ],
+        [
+          3,
+          "b\"'\\x0b\\x00\\x00\\x00\\x00\\x00\\x00\""
+        ],
+        [
+          4,
+          "b'o\\x04\\x00\\x00\\x00\\x00\\x00\\x00'"
+        ],
+        [
+          5,
+          "b'\\x02\\x80\\xde\\x80'"
+        ],
+        [
+          6,
+          "b'\\n\\x00\\x00\\x00'"
+        ]
+      ],
+      "key_metadata": null,
+      "split_offsets": [
+        4
+      ],
+      "equality_ids": null,
+      "sort_order_id": null,
+      "readable_metrics": {
+        "stack_size": {
+          "column_size": 123,
+          "value_count": 134173,
+          "null_value_count": 0,
+          "nan_value_count": null,
+          "lower_bound": 1,
+          "upper_bound": 3
+        },
+        "stack": {
+          "column_size": null,
+          "value_count": null,
+          "null_value_count": null,
+          "nan_value_count": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "vacancies": {
+          "column_size": 40847,
+          "value_count": 134173,
+          "null_value_count": 0,
+          "nan_value_count": null,
+          "lower_bound": 1,
+          "upper_bound": 2855
+        },
+        "salary_count": {
+          "column_size": 38071,
+          "value_count": 134173,
+          "null_value_count": 0,
+          "nan_value_count": null,
+          "lower_bound": 0,
+          "upper_bound": 1135
+        },
+        "median_salary_rub": {
+          "column_size": 5157,
+          "value_count": 134173,
+          "null_value_count": 132459,
+          "nan_value_count": null,
+          "lower_bound": "52200.00",
+          "upper_bound": "420000.00"
+        },
+        "minimum_salary_count": {
+          "column_size": 88,
+          "value_count": 134173,
+          "null_value_count": 0,
+          "nan_value_count": null,
+          "lower_bound": 10,
+          "upper_bound": 10
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "threshold": 30,
+  "snapshot_id": 7225371449087951713,
+  "groups": [
+    {
+      "stack_size": 1,
+      "count": 1269
+    },
+    {
+      "stack_size": 2,
+      "count": 17798
+    },
+    {
+      "stack_size": 3,
+      "count": 115106
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "rank": 1,
+    "stack_size": 1,
+    "stack": [
+      "python"
+    ],
+    "vacancies": 2855,
+    "salary_count": 1135,
+    "median_salary_rub": "155295.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 2,
+    "stack_size": 1,
+    "stack": [
+      "postgresql"
+    ],
+    "vacancies": 1345,
+    "salary_count": 544,
+    "median_salary_rub": "175000.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 3,
+    "stack_size": 1,
+    "stack": [
+      "git"
+    ],
+    "vacancies": 943,
+    "salary_count": 470,
+    "median_salary_rub": "150000.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 4,
+    "stack_size": 1,
+    "stack": [
+      "docker"
+    ],
+    "vacancies": 834,
+    "salary_count": 330,
+    "median_salary_rub": "177704.13",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 5,
+    "stack_size": 1,
+    "stack": [
+      "sql"
+    ],
+    "vacancies": 790,
+    "salary_count": 359,
+    "median_salary_rub": "152250.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 6,
+    "stack_size": 1,
+    "stack": [
+      "django framework"
+    ],
+    "vacancies": 743,
+    "salary_count": 306,
+    "median_salary_rub": "150000.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 7,
+    "stack_size": 1,
+    "stack": [
+      "linux"
+    ],
+    "vacancies": 687,
+    "salary_count": 270,
+    "median_salary_rub": "150000.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 8,
+    "stack_size": 1,
+    "stack": [
+      "fastapi"
+    ],
+    "vacancies": 534,
+    "salary_count": 210,
+    "median_salary_rub": "179175.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 9,
+    "stack_size": 1,
+    "stack": [
+      "redis"
+    ],
+    "vacancies": 485,
+    "salary_count": 261,
+    "median_salary_rub": "174000.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 10,
+    "stack_size": 1,
+    "stack": [
+      "django"
+    ],
+    "vacancies": 369,
+    "salary_count": 163,
+    "median_salary_rub": "175000.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 1,
+    "stack_size": 2,
+    "stack": [
+      "postgresql",
+      "python"
+    ],
+    "vacancies": 1304,
+    "salary_count": 522,
+    "median_salary_rub": "175000.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 2,
+    "stack_size": 2,
+    "stack": [
+      "git",
+      "python"
+    ],
+    "vacancies": 905,
+    "salary_count": 453,
+    "median_salary_rub": "150000.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 3,
+    "stack_size": 2,
+    "stack": [
+      "docker",
+      "python"
+    ],
+    "vacancies": 792,
+    "salary_count": 320,
+    "median_salary_rub": "180000.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 4,
+    "stack_size": 2,
+    "stack": [
+      "python",
+      "sql"
+    ],
+    "vacancies": 773,
+    "salary_count": 350,
+    "median_salary_rub": "152250.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 5,
+    "stack_size": 2,
+    "stack": [
+      "django framework",
+      "python"
+    ],
+    "vacancies": 722,
+    "salary_count": 298,
+    "median_salary_rub": "150000.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 6,
+    "stack_size": 2,
+    "stack": [
+      "linux",
+      "python"
+    ],
+    "vacancies": 660,
+    "salary_count": 264,
+    "median_salary_rub": "149567.49",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 7,
+    "stack_size": 2,
+    "stack": [
+      "fastapi",
+      "python"
+    ],
+    "vacancies": 508,
+    "salary_count": 197,
+    "median_salary_rub": "180000.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 8,
+    "stack_size": 2,
+    "stack": [
+      "git",
+      "postgresql"
+    ],
+    "vacancies": 494,
+    "salary_count": 238,
+    "median_salary_rub": "152250.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 9,
+    "stack_size": 2,
+    "stack": [
+      "docker",
+      "postgresql"
+    ],
+    "vacancies": 484,
+    "salary_count": 212,
+    "median_salary_rub": "190700.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 10,
+    "stack_size": 2,
+    "stack": [
+      "python",
+      "redis"
+    ],
+    "vacancies": 457,
+    "salary_count": 242,
+    "median_salary_rub": "174000.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 1,
+    "stack_size": 3,
+    "stack": [
+      "git",
+      "postgresql",
+      "python"
+    ],
+    "vacancies": 475,
+    "salary_count": 226,
+    "median_salary_rub": "152250.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 2,
+    "stack_size": 3,
+    "stack": [
+      "docker",
+      "postgresql",
+      "python"
+    ],
+    "vacancies": 464,
+    "salary_count": 204,
+    "median_salary_rub": "195700.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 3,
+    "stack_size": 3,
+    "stack": [
+      "django framework",
+      "postgresql",
+      "python"
+    ],
+    "vacancies": 429,
+    "salary_count": 165,
+    "median_salary_rub": "150000.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 4,
+    "stack_size": 3,
+    "stack": [
+      "postgresql",
+      "python",
+      "sql"
+    ],
+    "vacancies": 362,
+    "salary_count": 183,
+    "median_salary_rub": "155295.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 5,
+    "stack_size": 3,
+    "stack": [
+      "git",
+      "linux",
+      "python"
+    ],
+    "vacancies": 344,
+    "salary_count": 156,
+    "median_salary_rub": "135000.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 6,
+    "stack_size": 3,
+    "stack": [
+      "docker",
+      "git",
+      "python"
+    ],
+    "vacancies": 336,
+    "salary_count": 167,
+    "median_salary_rub": "174000.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 7,
+    "stack_size": 3,
+    "stack": [
+      "git",
+      "python",
+      "sql"
+    ],
+    "vacancies": 299,
+    "salary_count": 159,
+    "median_salary_rub": "152250.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 8,
+    "stack_size": 3,
+    "stack": [
+      "fastapi",
+      "postgresql",
+      "python"
+    ],
+    "vacancies": 298,
+    "salary_count": 111,
+    "median_salary_rub": "200000.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 9,
+    "stack_size": 3,
+    "stack": [
+      "postgresql",
+      "python",
+      "redis"
+    ],
+    "vacancies": 294,
+    "salary_count": 135,
+    "median_salary_rub": "200000.00",
+    "minimum_salary_count": 10
+  },
+  {
+    "rank": 10,
+    "stack_size": 3,
+    "stack": [
+      "django framework",
+      "git",
+      "python"
+    ],
+    "vacancies": 280,
+    "salary_count": 141,
+    "median_salary_rub": "125000.00",
+    "minimum_salary_count": 10
+  }
+]

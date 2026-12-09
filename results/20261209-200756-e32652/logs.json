@@ -1,0 +1,10 @@
+{
+  "setup": "logs/20261209-200749-470309-setup.txt",
+  "bronze": "logs/20261209-200808-470727-bronze.txt",
+  "silver": "logs/20261209-201008-441229-silver.txt",
+  "gold": "logs/20261209-201209-239555-gold.txt",
+  "compare": "logs/20261209-201421-802575-compare.txt",
+  "versions": "logs/20261209-201541-646558-versions.txt",
+  "inventory": "logs/20261209-201803-273883-inventory.txt",
+  "archive": "logs/20261209-201814-516778-archive.txt"
+}

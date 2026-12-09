@@ -1,0 +1,43 @@
+Время: 2026-12-09T20:12:09.240047+03:00
+Команда: python scripts/lab.py gold
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/09 20:12:12 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/09 20:12:12 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in mesos/standalone/kubernetes and LOCAL_DIRS in YARN).
+Gold: точная медиана при наличии минимум 30 зарплат
+Топ-10, размер стека 1:
+ 1. python | вакансий 2855, зарплат 1135, медиана 155295.00
+ 2. postgresql | вакансий 1345, зарплат 544, медиана 175000.00
+ 3. git | вакансий 943, зарплат 470, медиана 150000.00
+ 4. docker | вакансий 834, зарплат 330, медиана 177704.13
+ 5. sql | вакансий 790, зарплат 359, медиана 152250.00
+ 6. django framework | вакансий 743, зарплат 306, медиана 150000.00
+ 7. linux | вакансий 687, зарплат 270, медиана 150000.00
+ 8. fastapi | вакансий 534, зарплат 210, медиана 179175.00
+ 9. redis | вакансий 485, зарплат 261, медиана 174000.00
+10. django | вакансий 369, зарплат 163, медиана 175000.00
+Топ-10, размер стека 2:
+ 1. postgresql + python | вакансий 1304, зарплат 522, медиана 175000.00
+ 2. git + python | вакансий 905, зарплат 453, медиана 150000.00
+ 3. docker + python | вакансий 792, зарплат 320, медиана 180000.00
+ 4. python + sql | вакансий 773, зарплат 350, медиана 152250.00
+ 5. django framework + python | вакансий 722, зарплат 298, медиана 150000.00
+ 6. linux + python | вакансий 660, зарплат 264, медиана 149567.49
+ 7. fastapi + python | вакансий 508, зарплат 197, медиана 180000.00
+ 8. git + postgresql | вакансий 494, зарплат 238, медиана 152250.00
+ 9. docker + postgresql | вакансий 484, зарплат 212, медиана 190700.00
+10. python + redis | вакансий 457, зарплат 242, медиана 174000.00
+Топ-10, размер стека 3:
+ 1. git + postgresql + python | вакансий 475, зарплат 226, медиана 152250.00
+ 2. docker + postgresql + python | вакансий 464, зарплат 204, медиана 195700.00
+ 3. django framework + postgresql + python | вакансий 429, зарплат 165, медиана 150000.00
+ 4. postgresql + python + sql | вакансий 362, зарплат 183, медиана 155295.00
+ 5. git + linux + python | вакансий 344, зарплат 156, медиана 135000.00
+ 6. docker + git + python | вакансий 336, зарплат 167, медиана 174000.00
+ 7. git + python + sql | вакансий 299, зарплат 159, медиана 152250.00
+ 8. fastapi + postgresql + python | вакансий 298, зарплат 111, медиана 200000.00
+ 9. postgresql + python + redis | вакансий 294, зарплат 135, медиана 200000.00
+10. django framework + git + python | вакансий 280, зарплат 141, медиана 125000.00
+Снапшот: 7225371449087951713
+Код завершения: 0
+Журнал: logs/20261209-201209-239555-gold.txt
