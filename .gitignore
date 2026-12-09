@@ -1,0 +1,9 @@
+.venv/
+.tools/
+.env
+__pycache__/
+.DS_Store
+.idea/
+data/
+warehouse/
+.runtime/

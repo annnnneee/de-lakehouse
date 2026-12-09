@@ -1,0 +1,5 @@
+pyspark==3.5.7
+pyiceberg[sql-sqlite,pyarrow]==0.10.0
+pyarrow==21.0.0
+boto3==1.40.76
+pandas==2.3.3

@@ -1,0 +1,17 @@
+name: de-lakehouse
+services:
+  rustfs:
+    image: rustfs/rustfs@sha256:8cc9801755448b71a786705ce76692c77e14936cccd87cf2fc31842e58f4d1ff
+    environment:
+      RUSTFS_ACCESS_KEY: ${S3_ACCESS_KEY}
+      RUSTFS_SECRET_KEY: ${S3_SECRET_KEY}
+      RUSTFS_VOLUMES: /data
+      RUSTFS_CONSOLE_ENABLE: 'true'
+    ports:
+      - '127.0.0.1:29000:9000'
+      - '127.0.0.1:29001:9001'
+    volumes:
+      - lakehouse-data:/data
+    mem_limit: 1g
+volumes:
+  lakehouse-data:

@@ -1,0 +1,11 @@
+{
+  "student": "Бондаренко Анна Андреевна",
+  "variant": 2,
+  "segment": "Программист, разработчик на Python",
+  "role": "Программист, разработчик",
+  "title_regex": "(?iu)(?<![\\p{L}\\p{N}_])python(?![\\p{L}\\p{N}_])",
+  "as_of": "2026-12-09",
+  "minimum_salary": 10000,
+  "maximum_salary": 2000000,
+  "source_sha256": "303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65"
+}
